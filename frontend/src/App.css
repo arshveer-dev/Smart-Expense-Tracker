@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer components {
+
+  /* INPUTS */
+
+  .field {
+    @apply mt-1 w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-slate-900 outline-none transition;
+  }
+
+  .field:focus {
+    @apply border-indigo-500 ring-4 ring-indigo-100;
+  }
+
+
+  /* MAIN BUTTON */
+
+  .primary {
+    @apply rounded-xl bg-slate-950 px-4 py-2.5 font-extrabold text-white transition;
+  }
+
+  .primary:hover {
+    @apply bg-indigo-700;
+  }
+
+
+  /* SECONDARY BUTTON */
+
+  .secondary {
+    @apply rounded-xl border border-slate-200 bg-white px-3 py-2 font-bold text-slate-900 transition;
+  }
+
+  .secondary:hover {
+    @apply bg-slate-100;
+  }
+
+
+  /* CARDS / PANELS */
+
+  .panel {
+    @apply rounded-2xl border border-slate-200 bg-white p-5 shadow-sm;
+  }
+
+
+  /* SIDEBAR NAVIGATION */
+
+  .nav {
+    @apply mb-2 flex w-full items-center gap-3 rounded-xl px-3 py-3 text-left font-bold text-white transition;
+    background-color: rgba(255, 255, 255, 0.08);
+  }
+
+  .nav:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+  }
+
+
+  /* CURRENT PAGE */
+
+  .nav-active {
+    @apply bg-indigo-600 text-white;
+  }
+
+  .nav-active:hover {
+    @apply bg-indigo-700;
+  }
+
+
+  /* ADD TRANSACTION BUTTON */
+
+  .nav-add {
+    @apply relative flex items-center gap-3 border border-indigo-400 bg-indigo-600 text-white shadow-lg;
+  }
+
+  .nav-add:hover {
+    @apply bg-indigo-700;
+  }
+
+
+  /* ADD TRANSACTION WHEN SELECTED */
+
+  .nav-add-active {
+    @apply bg-white text-indigo-700 border-white;
+  }
+
+  .nav-add-active:hover {
+    @apply bg-slate-100 text-indigo-700;
+  }
+
+
+  /* PLUS ICON */
+
+  .add-icon {
+    @apply flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-white text-xl font-black leading-none text-indigo-600;
+  }
+
+
+  /* OTHER SIDEBAR ICONS */
+
+  .nav-icon {
+    @apply flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-white/10 text-sm font-black text-white;
+  }
+
+
+  /* SMALL HEADING */
+
+  .eyebrow {
+    @apply text-xs font-black tracking-[.18em] text-indigo-600;
+  }
+
+
+  /* PAGE TITLE */
+
+  .title {
+    @apply mt-1 text-3xl font-black tracking-tight text-slate-900;
+  }
+
+
+  /* SECTION TITLE */
+
+  .section {
+    @apply mb-5 text-lg font-black text-slate-900;
+  }
+
+
+  /* MUTED TEXT */
+
+  .muted {
+    @apply text-sm text-slate-500;
+  }
+}

@@ -1,0 +1,1 @@
+const r=require("express").Router(),a=require("../middleware/auth"),c=require("../controllers/transactionController");r.use(a);r.get("/",c.list);r.get("/stats/summary",c.summary);r.post("/",c.create);r.put("/:id",c.update);r.delete("/:id",c.remove);module.exports=r;
